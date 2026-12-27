@@ -12,6 +12,6 @@ A one-sentence pillow complaint, written by `main.py` to `/output/entry.txt`.
 python3 main.py
 ```
 
-The entry is a single sentence (116 characters, inside the 160-character
+The entry is a single sentence (115 characters, inside the 160-character
 gate): a pillow recounts six years of 3am punches, fluffing-as-apology,
 and drool — the punch word, "apology," lands last.
